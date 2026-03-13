@@ -1,0 +1,9 @@
+[33m910b5a0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{0}: commit: Add prompt router implementation without secrets
+[33mf538b05[m HEAD@{1}: reset: moving to f538b05
+[33me0c8ec0[m HEAD@{2}: commit: Add env example without secrets and ignore .env
+[33m551d615[m HEAD@{3}: reset: moving to HEAD~1
+[33m8d21a35[m HEAD@{4}: commit: Ignore .env and logs
+[33m551d615[m HEAD@{5}: commit: Remove real API key and ignore .env
+[33m51a44fb[m HEAD@{6}: commit: Remove real API key and ignore .env
+[33mddf10fe[m HEAD@{7}: commit: Task Accomplished
+[33mf538b05[m HEAD@{8}: clone: from https://github.com/SaitejaSpidy18/LLM-AI-Router.git

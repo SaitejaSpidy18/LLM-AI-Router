@@ -1,0 +1,10 @@
+﻿services:
+  prompt-router:
+    build: .
+    container_name: llm-ai-router
+    ports:
+      - \"3000:3000\"
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
